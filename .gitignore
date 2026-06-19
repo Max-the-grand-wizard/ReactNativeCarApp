@@ -1,0 +1,17 @@
+# React Native / Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Android / Android Studio
+android/app/build/
+android/.gradle/
+android/local.properties
+*.iml
+.idea/
+.DS_Store
+
+# React Native 
+buck-out/
+.gradle/
+*.keystore
